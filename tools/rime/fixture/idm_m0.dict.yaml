@@ -1,0 +1,21 @@
+# IDM Project authored synthetic fixture. MIT; not a production language model.
+# Neither test sentence exists as an entry. Rime must combine these words.
+---
+name: idm_m0
+version: '1'
+sort: by_weight
+use_preset_vocabulary: false
+...
+我	wo	10000
+今天	jin tian	10000
+想	xiang	10000
+去	qu	10000
+超市	chao shi	10000
+明天	ming tian	10000
+早上	zao shang	10000
+九点	jiu dian	10000
+开会	kai hui	10000
+你好	ni hao	10000
+学习	xue xi	10000
+西安	xi an	10000
+先	xian	10000

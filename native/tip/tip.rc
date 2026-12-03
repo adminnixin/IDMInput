@@ -1,0 +1,27 @@
+#include <windows.h>
+1 ICON "../idm.ico"
+101 RCDATA "../../build/dictionary.bin"
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 0,1,2,0
+ PRODUCTVERSION 0,1,2,0
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_DLL
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "080404b0"
+  BEGIN
+   VALUE "CompanyName", "IDM Project\0"
+   VALUE "FileDescription", "IDM TSF Input Service Alpha\0"
+   VALUE "FileVersion", "0.1.2-alpha\0"
+   VALUE "ProductName", "IDM Input\0"
+   VALUE "ProductVersion", "0.1.2-alpha\0"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x0804, 1200
+ END
+END

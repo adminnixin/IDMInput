@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "entries": [
+    {"word":"见","pinyin":"xian","maxFrequency":25,"tag":"historical-reading","reason":"词典将此读音释为 to appear 并指向现；不继承现代常用 jian 读音的词形频率，保留精确召回。该上限是启动策略而非读音频率统计。","source":"data/source/chinese.json: cedict:见:xian4"}
+  ]
+}

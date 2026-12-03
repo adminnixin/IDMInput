@@ -1,0 +1,10 @@
+{
+  "version": "1.17.0",
+  "commit": "33e7814",
+  "release": "https://github.com/rime/librime/releases/tag/1.17.0",
+  "hashEvidence": "SHA-256 computed from retrieved official release assets; not a publisher signature",
+  "assets": [
+    {"architecture":"x64","name":"rime-33e7814-Windows-msvc-x64.7z","sha256":"7478c7caa4ff6b37de86daba1f7ce4a994a4f5ba24872a820fb2b3a9b01fed15"},
+    {"architecture":"x86","name":"rime-33e7814-Windows-msvc-x86.7z","sha256":"af235c26c06152ce09ceb8fe9d9ab9fba7ab43ce30aa952b40174d806f5cc3d9"}
+  ]
+}

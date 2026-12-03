@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "source": "IDM 项目独立编写的现代通用词种子；人工选词和注音，不含英文上屏义项",
+  "license": "CC-BY-SA-4.0；IDM Project 将本文件新编词条按 data/CC-BY-SA-4.0.txt 发布",
+  "frequencyPolicy": "保守启动权重 5000，尚未通过独立开发集校准；不宣称真实使用频率",
+  "entries": [
+    {"id":"idm:modern:小程序","w":"小程序","p":"xiao cheng xu","f":5000},
+    {"id":"idm:modern:视频号","w":"视频号","p":"shi pin hao","f":5000},
+    {"id":"idm:modern:工作群","w":"工作群","p":"gong zuo qun","f":5000},
+    {"id":"idm:modern:线上会议","w":"线上会议","p":"xian shang hui yi","f":5000},
+    {"id":"idm:modern:共享屏幕","w":"共享屏幕","p":"gong xiang ping mu","f":5000},
+    {"id":"idm:modern:会议链接","w":"会议链接","p":"hui yi lian jie","f":5000},
+    {"id":"idm:modern:开发环境","w":"开发环境","p":"kai fa huan jing","f":5000},
+    {"id":"idm:modern:版本控制","w":"版本控制","p":"ban ben kong zhi","f":5000},
+    {"id":"idm:modern:代码审查","w":"代码审查","p":"dai ma shen cha","f":5000},
+    {"id":"idm:modern:持续集成","w":"持续集成","p":"chi xu ji cheng","f":5000},
+    {"id":"idm:modern:单元测试","w":"单元测试","p":"dan yuan ce shi","f":5000},
+    {"id":"idm:modern:回归测试","w":"回归测试","p":"hui gui ce shi","f":5000},
+    {"id":"idm:modern:隐私设置","w":"隐私设置","p":"yin si she zhi","f":5000},
+    {"id":"idm:modern:权限管理","w":"权限管理","p":"quan xian guan li","f":5000},
+    {"id":"idm:modern:双因素认证","w":"双因素认证","p":"shuang yin su ren zheng","f":5000},
+    {"id":"idm:modern:离线模式","w":"离线模式","p":"li xian mo shi","f":5000},
+    {"id":"idm:modern:云文档","w":"云文档","p":"yun wen dang","f":5000},
+    {"id":"idm:modern:词库更新","w":"词库更新","p":"ci ku geng xin","f":5000}
+  ]
+}

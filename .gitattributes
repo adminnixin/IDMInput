@@ -1,0 +1,8 @@
+* text=auto
+/data/source/chinese.json -text
+/data/input/*.json -text
+/data/english-demo.json -text
+/data/CC-BY-SA-4.0.txt -text whitespace=-blank-at-eof
+/data/JIEBA-LICENSE.txt -text
+/tests/eval-input.txt -text
+*.ico binary

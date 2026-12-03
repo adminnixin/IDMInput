@@ -1,0 +1,5 @@
+config_version: '1'
+schema_list:
+  - schema: idm_m0
+menu:
+  page_size: 5

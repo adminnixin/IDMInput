@@ -1,0 +1,64 @@
+{
+  "version": "0.1.2-alpha",
+  "formatVersion": 2,
+  "chinese": 121412,
+  "indexKeys": 336184,
+  "englishDemo": 36,
+  "bytes": 35259845,
+  "sha256": "e73303a5919b3fb3eba12da4517eb893f66db51a8f8f3f16ebf320547b79ee12",
+  "sources": [
+    {
+      "file": "data/source/chinese.json",
+      "sha256": "8ca8a74a3cb0e34e49ced3348228d2ca4877d5a6006a9a28dfc6c329c4bcc02f"
+    },
+    {
+      "file": "data/input/modern.json",
+      "sha256": "32d00130c2aa2a44acb9f0bc65f1474ccee0cc4a652abb0d8d6503f81b750549"
+    },
+    {
+      "file": "data/input/reading-overrides.json",
+      "sha256": "59ef21d1fb5b49c1f21a06970b4efdfa32ac46743fa533869433725d75297a07"
+    },
+    {
+      "file": "data/english-demo.json",
+      "sha256": "fed0600a4f9da7c6adc0ab49aa6528e042b2a3d31c9948a6daee859c31156235"
+    }
+  ],
+  "license": "CC-BY-SA-4.0 (Chinese derivative data and authored modern additions); MIT (jieba frequencies)",
+  "modifications": [
+    "merge tone-free word/pinyin duplicates while retaining tone/source identities",
+    "bounded hot index with complete exact-pinyin overflow",
+    "Chinese input independent of English gloss",
+    "explicit reading frequency overrides; existing frequency scales otherwise retained",
+    "stable content-derived lexeme and tonal reading IDs",
+    "original Alpha English demo senses; not human audited"
+  ],
+  "buildQuality": {
+    "sourceRecords": 122069,
+    "normalizedRecords": 121412,
+    "mergedRecords": 657,
+    "uniqueWords": 120691,
+    "emptyGlossRecords": 18,
+    "indexKeys": 336184,
+    "references": 744089,
+    "hotLimit": 90,
+    "prefixBuildLimit": 160,
+    "exactOverflow": 524,
+    "exactMissing": 0,
+    "maxBucket": 189,
+    "appliedOverrides": [
+      {
+        "word": "见",
+        "pinyin": "xian",
+        "maxFrequency": 25,
+        "tag": "historical-reading",
+        "reason": "词典将此读音释为 to appear 并指向现；不继承现代常用 jian 读音的词形频率，保留精确召回。该上限是启动策略而非读音频率统计。",
+        "source": "data/source/chinese.json: cedict:见:xian4",
+        "previousFrequency": 7131.418069858997,
+        "effectiveFrequency": 25
+      }
+    ],
+    "frequencyCalibration": "Existing scores retained except explicit reading overrides; cross-source calibration pending."
+  },
+  "humanSemanticAudit": false
+}

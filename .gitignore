@@ -1,0 +1,6 @@
+/build/
+/release/
+/记录/
+*.user
+*.suo
+/.vs/
